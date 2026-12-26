@@ -1,17 +1,19 @@
 # 🚦 Traffic Light Project
 
-A simple Traffic Light Simulation built using HTML and CSS.
+A simple Traffic Light Simulation built using HTML,CSS and JAVASCRIPT.
 
 ## 📌 About the Project
 
 This project represents a basic traffic light system with three lights: Red, Yellow, and Green.
 
-It is created to practice HTML and CSS fundamentals.
+It is created to practice HTML, CSS AND JAVASCRIPT fundamentals.
 
 ## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
+- Javascript
+
 
 ## ✨ Features
 
