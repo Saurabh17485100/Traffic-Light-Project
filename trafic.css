@@ -1,0 +1,21 @@
+div {
+    background-color: black;
+}
+
+.outer {
+    height: 400px;
+    width: 250px;
+    border-radius: 25px;
+    border: 2px solid black;
+    margin: 50px auto;
+}
+
+
+.inner {
+    height: 115px;
+    width: 115px;
+    border-radius: 50%;
+    background-color: white;
+    border: 2px solid white;
+    margin: 10px auto;
+}
